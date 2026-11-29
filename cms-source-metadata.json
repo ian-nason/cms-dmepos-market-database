@@ -1,0 +1,749 @@
+[
+  {
+    "title": "Market Saturation & Utilization Core-Based Statistical Areas : 2025-12-01",
+    "temporal": [
+      {
+        "@type": "PeriodOfTime",
+        "startDate": "2025-01-01",
+        "endDate": "2025-12-31"
+      }
+    ],
+    "modified": "2026-06-10",
+    "license": null,
+    "description": "The Market Saturation and Utilization Core-Based Statistical Areas (CBSA) dataset provides monitoring of market saturation. CBSAs are geographical delineations that are Census Bureau-defined urban clusters of at least 10,000 people. Market saturation, in the present context, refers to the density of providers of a particular service within a defined geographic area relative to the number of beneficiaries receiving that service in the area. The data can be used to reveal the degree to which use of a service is related to the number of providers servicing a geographic region. There are also a number of secondary research uses for these data, but one objective of making these data public is to assist health care providers in making informed decisions about their service locations and the beneficiary population they serve.",
+    "landingPage": {
+      "@type": "Document",
+      "title": "Market Saturation & Utilization Core-Based Statistical Areas",
+      "accessURL": "https://data.cms.gov/summary-statistics-on-use-and-payments/program-integrity-market-saturation-by-type-of-service/market-saturation-utilization-core-based-statistical-areas"
+    },
+    "identifier": "https://data.cms.gov/data-api/v1/dataset/9b0e7798-d945-48fc-9861-d38bb5083a74/data-viewer",
+    "files": [
+      {
+        "url": "https://data.cms.gov/sites/default/files/2026-06/961acc57-feba-49d1-be84-3a3d3f7085fd/MSAT_CBSA_Dataset_Release_R23_26-04-28.csv",
+        "license": "https://www.usa.gov/government-works",
+        "api_id": "0fbecc0d-3217-403e-b77c-04d04d8dd50d",
+        "status": 200,
+        "bytes": "20",
+        "etag": null,
+        "last_modified": "Mon, 01 Jun 2026 16:25:50 GMT",
+        "count": {
+          "found_rows": 228484,
+          "total_rows": 228484
+        },
+        "sample": [
+          {
+            "reference_period": "2015-01-01 to 2015-12-31",
+            "type_of_service": "Ambulance (Emergency & Non-Emergency)",
+            "aggregation_level": "NATION + TERRITORIES",
+            "cbsa": "--ALL--",
+            "cbsatitle": "--ALL--",
+            "number_of_fee_for_service_beneficiaries": "37359009",
+            "number_of_providers": "9078",
+            "average_number_of_users_per_provider": "424.34",
+            "percentage_of_users_out_of_ffs_beneficiaries": "10.31%",
+            "number_of_users": "3852199",
+            "average_number_of_providers_per_cbsa": "116.56",
+            "number_of_dual_eligible_users": "1085184",
+            "percentage_of_dual_eligible_users_out_of_total_users": "28.17%",
+            "percentage_of_dual_eligible_users_out_of_dual_eligible_ffs_beneficiaries": "17.24%",
+            "total_payment": "3430203621",
+            "number_of_fee_for_service_beneficiaries_dual_color": " ",
+            "number_of_fee_for_service_beneficiaries_description": " ",
+            "number_of_providers_dual_color": " ",
+            "number_of_providers_description": " ",
+            "average_number_of_users_per_provider_dual_color": " ",
+            "average_number_of_users_per_provider_description": " ",
+            "percentage_of_users_out_of_ffs_beneficiaries_dual_color": " ",
+            "percentage_of_users_out_of_ffs_beneficiaries_description": " ",
+            "number_of_users_dual_color": " ",
+            "number_of_users_description": " ",
+            "average_number_of_providers_per_cbsa_dual_color": " ",
+            "average_number_of_providers_per_cbsa_description": " ",
+            "number_of_dual_eligible_users_dual_color": " ",
+            "number_of_dual_eligible_users_description": " ",
+            "percentage_of_dual_eligible_users_out_of_total_users_dual_color": " ",
+            "percentage_of_dual_eligible_users_out_of_total_users_description": " ",
+            "percentage_of_dual_eligible_users_out_of_dual_eligible_ffs_beneficiaries_dual_color": " ",
+            "percentage_of_dual_eligible_users_out_of_dual_eligible_ffs_beneficiaries_dual_color_description": " ",
+            "total_payment_dual_color": " ",
+            "total_payment_description": " ",
+            "number_of_fee_for_service_beneficiaries_change": " ",
+            "number_of_providers_change": " ",
+            "average_number_of_users_per_provider_change": " ",
+            "percentage_of_users_out_of_ffs_beneficiaries_change": " ",
+            "number_of_users_change": " ",
+            "average_number_of_providers_per_cbsa_change": " ",
+            "number_of_dual_eligible_users_change": " ",
+            "percentage_of_dual_eligible_users_out_of_total_users_change": " ",
+            "percentage_of_dual_eligible_users_out_of_dual_eligible_ffs_beneficiaries_change": " ",
+            "total_payment_change": " "
+          },
+          {
+            "reference_period": "2015-01-01 to 2015-12-31",
+            "type_of_service": "Ambulance (Emergency & Non-Emergency)",
+            "aggregation_level": "CBSA",
+            "cbsa": "10100",
+            "cbsatitle": "Aberdeen, SD",
+            "number_of_fee_for_service_beneficiaries": "7526",
+            "number_of_providers": "3",
+            "average_number_of_users_per_provider": "231",
+            "percentage_of_users_out_of_ffs_beneficiaries": "9.21%",
+            "number_of_users": "693",
+            "average_number_of_providers_per_cbsa": "3",
+            "number_of_dual_eligible_users": "174",
+            "percentage_of_dual_eligible_users_out_of_total_users": "25.11%",
+            "percentage_of_dual_eligible_users_out_of_dual_eligible_ffs_beneficiaries": "18.73%",
+            "total_payment": "588150.97",
+            "number_of_fee_for_service_beneficiaries_dual_color": "BLUE 2",
+            "number_of_fee_for_service_beneficiaries_description": "Second Lowest 25% (6,630 - 12,463 Beneficiaries)",
+            "number_of_providers_dual_color": "BLUE 1",
+            "number_of_providers_description": "Lowest 25% (Less than 5 Providers)",
+            "average_number_of_users_per_provider_dual_color": "BLUE 3",
+            "average_number_of_users_per_provider_description": "Third Lowest 25% (146.63 - 252.66 Users)",
+            "percentage_of_users_out_of_ffs_beneficiaries_dual_color": "BLUE 2",
+            "percentage_of_users_out_of_ffs_beneficiaries_description": "Second Lowest 25% (8.39% - 10.47% of Users)",
+            "number_of_users_dual_color": "BLUE 2",
+            "number_of_users_description": "Second Lowest 25% (592 - 1,214 Users)",
+            "average_number_of_providers_per_cbsa_dual_color": "BLUE 1",
+            "average_number_of_providers_per_cbsa_description": "Lowest 25% (Less than 5.00 Providers)",
+            "number_of_dual_eligible_users_dual_color": "BLUE 2",
+            "number_of_dual_eligible_users_description": "Second Lowest 25% (166 - 349 Dual Eligible Users)",
+            "percentage_of_dual_eligible_users_out_of_total_users_dual_color": "BLUE 2",
+            "percentage_of_dual_eligible_users_out_of_total_users_description": "Second Lowest 25% (21.67% - 26.95% of Total Users)",
+            "percentage_of_dual_eligible_users_out_of_dual_eligible_ffs_beneficiaries_dual_color": "BLUE 3",
+            "percentage_of_dual_eligible_users_out_of_dual_eligible_ffs_beneficiaries_dual_color_description": "Third Lowest 25% (17.06% - 19.32% of Total FFS Beneficiaries)",
+            "total_payment_dual_color": "BLUE 2",
+            "total_payment_description": "Second Lowest 25% ($525,929.51 - $1,042,852.56 )",
+            "number_of_fee_for_service_beneficiaries_change": " ",
+            "number_of_providers_change": " ",
+            "average_number_of_users_per_provider_change": " ",
+            "percentage_of_users_out_of_ffs_beneficiaries_change": " ",
+            "number_of_users_change": " ",
+            "average_number_of_providers_per_cbsa_change": " ",
+            "number_of_dual_eligible_users_change": " ",
+            "percentage_of_dual_eligible_users_out_of_total_users_change": " ",
+            "percentage_of_dual_eligible_users_out_of_dual_eligible_ffs_beneficiaries_change": " ",
+            "total_payment_change": " "
+          }
+        ],
+        "dictionary": {
+          "identifier": "d6937c7d-eb7f-48f2-b657-2ee18c7e70b7",
+          "data": {
+            "title": "Market Saturation & Utilization Core Based Statistical Areas Data Dictionary",
+            "fields": [
+              {
+                "name": "reference_period",
+                "label": "Reference Period",
+                "description": "The selected one-year time period of observations"
+              },
+              {
+                "name": "type_of_service",
+                "label": "Type of Service",
+                "description": "The selected health service area"
+              },
+              {
+                "name": "aggregation_level",
+                "label": "Aggregation Level",
+                "description": "A variable classifying the observation as the \"State\", \"County\", \"CBSA\" or \"Nation + Territories\" level"
+              },
+              {
+                "name": "cbsa",
+                "label": "CBSA Code",
+                "description": "Five digit code to specify CBSA or \"--ALL--\" to indicate \"Nation + Territories\" level"
+              },
+              {
+                "name": "cbsatitle",
+                "label": "CBSA Name",
+                "description": "CBSA name, or --ALL-- to indicate \"Nation + Territories\""
+              },
+              {
+                "name": "number_of_fee_for_service_beneficiaries",
+                "label": "Number of Fee-for-Service Beneficiaries",
+                "description": "Total number of FFS beneficiaries in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "number_of_providers",
+                "label": "Number of Providers",
+                "description": "Total number of providers in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "average_number_of_users_per_provider",
+                "label": "Average Number of Users per Provider",
+                "description": "The average number of users per provider in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "percentage_of_users_out_of_ffs_beneficiaries",
+                "label": "Percentage of Users out of FFS Beneficiaries",
+                "description": "The percentage of users out of FFS beneficiaries in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "number_of_users",
+                "label": "Number of Users",
+                "description": "The total number of users in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "average_number_of_providers_per_cbsa",
+                "label": "Average Number of Providers per CBSA",
+                "description": "The average number of providers per CBSA  for specified reference period and service area. Only populated for CBSAs"
+              },
+              {
+                "name": "number_of_dual_eligible_users",
+                "label": "Number of Dual Eligible Users",
+                "description": "The number of users qualifying for Medicare and any level of Medicaid coverage in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "percentage_of_dual_eligible_users_out_of_total_users",
+                "label": "Percentage of Dual Eligible Users out of Total Users",
+                "description": "The percentage of dual eligible users out of the total number of users in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "percentage_of_dual_eligible_users_out_of_dual_eligible_ffs_beneficiaries",
+                "label": "Percentage of Dual Eligible Users out of Dual Eligible FFS Beneficiaries",
+                "description": "The percentage of dual eligible users out of the total number FFS beneficiaries in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "total_payment",
+                "label": "Total Payment",
+                "description": "The total payment in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "number_of_fee_for_service_beneficiaries_dual_color",
+                "label": "Number of Fee-for-Service Beneficiaries Dual Color",
+                "description": "The color scale for Number of Fee for Service Beneficiaries in selected geographic region for specified reference period and service area which indicates the quartile or extreme value in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "number_of_fee_for_service_beneficiaries_description",
+                "label": "Number of Fee-for-Service Beneficiaries Description",
+                "description": "The description for the range of Number of Fee for Service Beneficiaries calculated by quartiles and extreme values"
+              },
+              {
+                "name": "number_ of_ providers_dual_color",
+                "label": "Number of Providers Dual Color",
+                "description": "The color scale for Number of Providers in selected geographic region for specified reference period and service area which indicates the quartile or extreme value in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "number_of_providers_description",
+                "label": "Number of Providers Description",
+                "description": "The description for the range of Number of Providers calculated by quartiles and extreme values"
+              },
+              {
+                "name": "average_number_of_users_per_provider_dual_color",
+                "label": "Average Number of Users per Provider Dual Color",
+                "description": "The color scale for Average Number of Users per Provider in selected geographic region for specified reference period and service area which indicates the quartile or extreme value in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "average_number_of_users_per_provider_description",
+                "label": "Average Number of Users per Provider Description",
+                "description": "The description for the range of Average Number of Users per Provider calculated by quartiles and extreme values"
+              },
+              {
+                "name": "percentage_of_users_out_of_ffs_beneficiaries_dual_color",
+                "label": "Percentage of Users Out of Fee-For-Service Beneficiaries Dual Color",
+                "description": "The color scale for Percentage of Users out of FFS Beneficiaries in selected geographic region for specified reference period and service area which indicates the quartile or extreme value in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "percentage_of_users_out_of_ffs_beneficiaries_description",
+                "label": "Percentage of Users Out of Fee-for-Service Beneficiaries Description",
+                "description": "The description for the range of Percentage of Users out of FFS Beneficiaries calculated by quartiles and extreme values"
+              },
+              {
+                "name": "number_of_users_dual_color",
+                "label": "Number of Users Dual Color",
+                "description": "The color scale for Number of Users in selected geographic region for specified reference period and service area which indicates the quartile or extreme value in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "number_of_users_description",
+                "label": "Number of Users Description",
+                "description": "The description for the range of Number of Users calculated by quartiles and extreme values"
+              },
+              {
+                "name": "average_number_of_providers_per_cbsa_dual_color",
+                "label": "Average Number of Providers per CBSA Dual Color",
+                "description": "The color scale for Average Number of Providers per CBSA in selected geographic region for specified reference period and service area which indicates the quartile or extreme value in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "average_number_of_providers_per_cbsa_description",
+                "label": "Average Number of Providers per CBSA Description",
+                "description": "The description for the range of Average Number of Providers per CBSA calculated by quartiles and extreme values"
+              },
+              {
+                "name": "number_of_dual_eligible_users_dual_color",
+                "label": "Number of Dual Eligible Users Dual Color",
+                "description": "The color scale for Number of Dual Eligible Users in selected geographic region for specified reference period and service area which indicates the quartile or extreme value in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "number_of_dual_eligible_users_description",
+                "label": "Number of Dual Eligible Users Description",
+                "description": "The description for the range of Number of Dual Eligible Users calculated by quartiles and extreme values"
+              },
+              {
+                "name": "percentage_of_dual_eligible_users_out_of_total_users_dual_color",
+                "label": "Percentage of Dual Eligible Users Out of Total Users Dual Color",
+                "description": "The color scale for Percentage of Dual Eligible Users out of Total Users in selected geographic region for specified reference period and service area which indicates the quartile or extreme value in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "percentage_of_dual_eligible_users_out_of_total_users_description",
+                "label": "Percentage of Dual Eligible Users Out of Total Users Description",
+                "description": "The description for the range of Percentage of Dual Eligible Users out of Total Users calculated by quartiles and extreme values"
+              },
+              {
+                "name": "percentage_of_dual_eligible_users_out_of_dual_eligible_ffs_beneficiaries_dual_color",
+                "label": "Percentage of Dual Eligible Users Out of Dual Eligible Fee-for-Service Beneficiaries Dual Color",
+                "description": "The color scale for Percentage of Dual Eligible Users out of Dual Eligible FFS Beneficiaries in selected geographic region for specified reference period and service area which indicates the quartile or extreme value in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "percentage_of_dual_eligible_users_out_of_dual_eligible_ffs_beneficiaries_dual_color_description",
+                "label": "Percentage of Dual Eligible Users Out of Dual Eligible Fee-for-Service Beneficiaries Description",
+                "description": "The description for the range of Percentage of Dual Eligible Users out of Dual Eligible FFS Beneficiaries calculated by quartiles and extreme values"
+              },
+              {
+                "name": "total_payment_dual_color",
+                "label": "Total Payments Dual Color",
+                "description": "The color scale for Total Payment in selected geographic region for specified reference period and service area which indicates the quartile or extreme value in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "total_payment_description",
+                "label": "Total Payments Description",
+                "description": "The description for the range of Total Payment calculated by quartiles and extreme values"
+              },
+              {
+                "name": "number_of_fee_for_service_beneficiaries_change",
+                "label": "Number of Fee-for-Service Beneficiaries % Change",
+                "description": "The percentage change from the first to the most recent reference period for  Number of FFS Beneficiaries"
+              },
+              {
+                "name": "number_of_providers_change",
+                "label": "Number of Providers % Change",
+                "description": "The percentage change from the first to the most recent reference period for Number of Providers"
+              },
+              {
+                "name": "average_number_of_users_per_provider_change",
+                "label": "Average Number of Users per Provider % Change",
+                "description": "The percentage change from the first to the most recent reference period for Average Number of Users per Provider"
+              },
+              {
+                "name": "percentage_of_users_out_of_ffs_beneficiaries_change",
+                "label": "Percentage of Users out of FFS Beneficiaries % Change",
+                "description": "The percentage change from the first to the most recent reference period for Percentage of Users out of FFS Beneficiaries"
+              },
+              {
+                "name": "number_of_users_change",
+                "label": "Number of Users % Change",
+                "description": "The percentage change from the first to the most recent reference period for Number of Users"
+              },
+              {
+                "name": "average_number_of_providers_per_cbsa_change",
+                "label": "Average Number of Providers per CBSA % Change",
+                "description": "The percentage change from the first to the most recent reference period for Average Number of Providers per CBSA"
+              },
+              {
+                "name": "number_of_dual_eligible_users_change",
+                "label": "Number of Dual Eligible Users % Change",
+                "description": "The percentage change from the first to the most recent reference period for  Number of Dual Eligible Users"
+              },
+              {
+                "name": "percentage_of_dual_eligible_users_out_of_total_users_change",
+                "label": "Percentage of Dual Eligible Users out of Total Users % Change",
+                "description": "The percentage change from the first to the most recent reference period for  Percentage of Dual Eligible Users out of Total Users"
+              },
+              {
+                "name": "percentage_of_dual_eligible_users_out_of_dual_eligible_ffs_beneficiaries_change",
+                "label": "Percentage of Dual Eligible Users out of Dual Eligible FFS Beneficiaries % Change",
+                "description": "The percentage change from the first to the most recent reference period for  Percentage of Dual Eligible Users out of Dual Eligible FFS Beneficiaries"
+              },
+              {
+                "name": "total_payment_change",
+                "label": "Total Payment % Change",
+                "description": "The percentage change from the first to the most recent reference period for Total Payment"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "title": "Market Saturation & Utilization State-County : 2025-12-01",
+    "temporal": [
+      {
+        "@type": "PeriodOfTime",
+        "startDate": "2025-01-01",
+        "endDate": "2025-12-31"
+      }
+    ],
+    "modified": "2026-06-10",
+    "license": null,
+    "description": "The Market Saturation and Utilization State-County dataset provides monitoring of market saturation. Market saturation, in the present context, refers to the density of providers of a particular service within a defined geographic area relative to the number of beneficiaries receiving that service in the area. The data can be used to reveal the degree to which use of a service is related to the number of providers servicing a geographic region. There are also a number of secondary research uses for these data, but one objective of making these data public is to assist health care providers in making informed decisions about their service locations and the beneficiary population they serve.",
+    "landingPage": {
+      "@type": "Document",
+      "title": "Market Saturation & Utilization State-County",
+      "accessURL": "https://data.cms.gov/summary-statistics-on-use-and-payments/program-integrity-market-saturation-by-type-of-service/market-saturation-utilization-state-county"
+    },
+    "identifier": "https://data.cms.gov/data-api/v1/dataset/8900b9c5-50b7-43de-9bdd-0d7113a8355e/data-viewer",
+    "files": [
+      {
+        "url": "https://data.cms.gov/sites/default/files/2026-06/b35fc716-964f-4af1-8300-fb0c72dbf162/MSATMarket_Saturation_and_Utilization_State_County_Dataset_Release_R23_2026-04-23.csv",
+        "license": "https://www.usa.gov/government-works",
+        "api_id": "dc7003f9-5dfa-4b74-8c54-537ef4ed4642",
+        "status": 200,
+        "bytes": "20",
+        "etag": null,
+        "last_modified": "Mon, 01 Jun 2026 16:00:35 GMT",
+        "count": {
+          "found_rows": 1030290,
+          "total_rows": 1030290
+        },
+        "sample": [
+          {
+            "reference_period": "2020-01-01 to 2020-12-31",
+            "type_of_service": "Ambulance (Emergency & Non-Emergency)",
+            "aggregation_level": "NATION + TERRITORIES",
+            "state": "--ALL--",
+            "county": "--ALL--",
+            "state_fips": " ",
+            "county_fips": " ",
+            "number_of_fee_for_service_beneficiaries": "36,342,691",
+            "number_of_providers": "8,780",
+            "average_number_of_users_per_provider": "457.58",
+            "percentage_of_users_out_of_ffs_beneficiaries": "11.05%",
+            "number_of_users": "4,017,592",
+            "average_number_of_providers_per_county": "35.81",
+            "number_of_dual_eligible_users": "1,151,473",
+            "percentage_of_dual_eligible_users_out_of_total_users": "28.66%",
+            "percentage_of_dual_eligible_users_out_of_dual_eligible_ffs_beneficiaries": "19.35%",
+            "total_payment": "$3,731,546,031.63",
+            "moratorium": " ",
+            "number_of_fee_for_service_beneficiaries_dual_color": " ",
+            "number_of_fee_for_service_beneficiaries_description": " ",
+            "number_of_providers_dual_color": " ",
+            "number_of_providers_description": " ",
+            "average_number_of_users_per_provider_dual_color": " ",
+            "average_number_of_users_per_provider_description": " ",
+            "percentage_of_users_out_of_ffs_beneficiaries_dual_color": " ",
+            "percentage_of_users_out_of_ffs_beneficiaries_description": " ",
+            "number_of_users_dual_color": " ",
+            "number_of_users_description": " ",
+            "average_number_of_providers_per_county_dual_color": " ",
+            "average_number_of_providers_per_county_description": " ",
+            "number_of_dual_eligible_users_dual_color": " ",
+            "number_of_dual_eligible_users_description": " ",
+            "percentage_of_dual_eligible_users_out_of_total_users_dual_color": " ",
+            "percentage_of_dual_eligible_users_out_of_total_users_description": " ",
+            "percentage_of_dual_eligible_users_out_of_dual_eligible_ffs_beneficiaries_dual_color": " ",
+            "percentage_of_dual_eligible_users_out_of_dual_eligible_ffs_beneficiaries_description": " ",
+            "total_payment_dual_color": " ",
+            "total_payment_description": " ",
+            "number_of_fee_for_service_beneficiaries_change": "0.61%",
+            "number_of_providers_change": "-0.39%",
+            "average_number_of_users_per_provider_change": "-7.69%",
+            "percentage_of_users_out_of_ffs_beneficiaries_change": "-8.60%",
+            "number_of_users_change": "-8.04%",
+            "average_number_of_providers_per_county_change": "-10.14%",
+            "number_of_dual_eligible_users_change": "-14.61%",
+            "percentage_of_dual_eligible_users_out_of_total_users_change": "-7.13%",
+            "percentage_of_dual_eligible_users_out_of_dual_eligible_ffs_beneficiaries_change": "-5.70%",
+            "total_payment_change": "-7.58%"
+          },
+          {
+            "reference_period": "2020-01-01 to 2020-12-31",
+            "type_of_service": "Ambulance (Emergency & Non-Emergency)",
+            "aggregation_level": "STATE",
+            "state": "AL",
+            "county": "--ALL--",
+            "state_fips": "01",
+            "county_fips": " ",
+            "number_of_fee_for_service_beneficiaries": "536,961",
+            "number_of_providers": "145",
+            "average_number_of_users_per_provider": "460.60",
+            "percentage_of_users_out_of_ffs_beneficiaries": "12.44%",
+            "number_of_users": "66,787",
+            "average_number_of_providers_per_county": "11.56",
+            "number_of_dual_eligible_users": "19,736",
+            "percentage_of_dual_eligible_users_out_of_total_users": "29.55%",
+            "percentage_of_dual_eligible_users_out_of_dual_eligible_ffs_beneficiaries": "19.85%",
+            "total_payment": "$69,283,867.06",
+            "moratorium": "No",
+            "number_of_fee_for_service_beneficiaries_dual_color": "BLUE 3",
+            "number_of_fee_for_service_beneficiaries_description": "Third Lowest 25% (460,992 - 838,953 Beneficiaries)",
+            "number_of_providers_dual_color": "BLUE 3",
+            "number_of_providers_description": "Third Lowest 25% (144 - 229 Providers)",
+            "average_number_of_users_per_provider_dual_color": "BLUE 3",
+            "average_number_of_users_per_provider_description": "Third Lowest 25% (340.93 - 464.40 Users)",
+            "percentage_of_users_out_of_ffs_beneficiaries_dual_color": "BLUE 4",
+            "percentage_of_users_out_of_ffs_beneficiaries_description": "Top 25% Excl. Extreme Values (12.01% - 14.29% of Users)",
+            "number_of_users_dual_color": "BLUE 3",
+            "number_of_users_description": "Third Lowest 25% (48,053 - 93,918 Users)",
+            "average_number_of_providers_per_county_dual_color": "BLUE 2",
+            "average_number_of_providers_per_county_description": "Second Lowest 25% (7.27 - 14.19 Providers)",
+            "number_of_dual_eligible_users_dual_color": "BLUE 3",
+            "number_of_dual_eligible_users_description": "Third Lowest 25% (12,534 - 26,074 Dual Eligible Users)",
+            "percentage_of_dual_eligible_users_out_of_total_users_dual_color": "BLUE 3",
+            "percentage_of_dual_eligible_users_out_of_total_users_description": "Third Lowest 25% (26.11% - 31.06% of Total Users)",
+            "percentage_of_dual_eligible_users_out_of_dual_eligible_ffs_beneficiaries_dual_color": "BLUE 3",
+            "percentage_of_dual_eligible_users_out_of_dual_eligible_ffs_beneficiaries_description": "Third Lowest 25% (19.31% - 21.01% of Total FFS Beneficiaries)",
+            "total_payment_dual_color": "BLUE 3",
+            "total_payment_description": "Third Lowest 25% ($45,105,368.36 - $99,702,621.75 )",
+            "number_of_fee_for_service_beneficiaries_change": "-1.92%",
+            "number_of_providers_change": "-0.68%",
+            "average_number_of_users_per_provider_change": "-8.15%",
+            "percentage_of_users_out_of_ffs_beneficiaries_change": "-6.96%",
+            "number_of_users_change": "-8.78%",
+            "average_number_of_providers_per_county_change": "-6.02%",
+            "number_of_dual_eligible_users_change": "-19.80%",
+            "percentage_of_dual_eligible_users_out_of_total_users_change": "-12.08%",
+            "percentage_of_dual_eligible_users_out_of_dual_eligible_ffs_beneficiaries_change": "-6.10%",
+            "total_payment_change": "-7.18%"
+          }
+        ],
+        "dictionary": {
+          "identifier": "5a3016af-a6a3-43e2-b6f8-e074c56ed492",
+          "data": {
+            "title": "Market Saturation & Utilization State-County Data Dictionary",
+            "fields": [
+              {
+                "name": "reference_period",
+                "label": "Reference Period",
+                "description": "The selected one-year time period of observations"
+              },
+              {
+                "name": "type_of_service",
+                "label": "Type of Service",
+                "description": "The selected health service area"
+              },
+              {
+                "name": "aggregation_level",
+                "label": "Aggregation Level",
+                "description": "A variable classifying the observation as the \"State\", \"County\", \"CBSA\" or \"Nation + Territories\" level"
+              },
+              {
+                "name": "state",
+                "label": "State",
+                "description": "Two letter abbreviation specifying state or territory, or --ALL-- to indicate \"Nation + Territories\" level"
+              },
+              {
+                "name": "county",
+                "label": "County",
+                "description": "County name, or --ALL-- to indicate \"Nation + Territories\" or \"State\" level"
+              },
+              {
+                "name": "state_fips",
+                "label": "State FIPS",
+                "description": "Two digit code to specify state or territory, or blank to indicate \"Nation + Territories\" level"
+              },
+              {
+                "name": "county_fips",
+                "label": "County FIPS",
+                "description": "Three digit code to specify county, or blank to\u00a0indicate \"Nation + Territories\" or \"State\" level"
+              },
+              {
+                "name": "number_of_fee_for_service_beneficiaries",
+                "label": "Number of Fee-for-Service Beneficiaries",
+                "description": "Total number of FFS beneficiaries in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "number_of_providers",
+                "label": "Number of Providers",
+                "description": "Total number of providers in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "average_number_of_users_per_provider",
+                "label": "Average Number of Users per Provider",
+                "description": "The average number of users per provider in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "percentage_of_users_out_of_ffs_beneficiaries",
+                "label": "Percentage of Users out of FFS Beneficiaries",
+                "description": "The percentage of users out of FFS beneficiaries in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "number_of_users",
+                "label": "Number of Users",
+                "description": "The total number of users in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "average_number_of_providers_per_county",
+                "label": "Average Number of Providers per County",
+                "description": "The average number of providers per county in selected geographic region for specified reference period and service area. Only populated for Counties"
+              },
+              {
+                "name": "number_of_dual_eligible_users",
+                "label": "Number of Dual Eligible Users",
+                "description": "The\u00a0 number of users qualifying for Medicare and any level of Medicaid coverage in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "percentage_of_dual_eligible_users_out_of_total_use",
+                "label": "Percentage of Dual Eligible Users out of Total Users",
+                "description": "The percentage of dual eligible users out of the total number of users in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "percentage_of_dual_eligible_users_out_of_dual_elig",
+                "label": "Percentage of Dual Eligible Users out of Dual Eligible FFS Beneficiaries",
+                "description": "The percentage of dual eligible users out of the total number FFS beneficiaries in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "total_payment",
+                "label": "Total Payment",
+                "description": "The total payment in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "moratorium",
+                "label": "Moratorium",
+                "description": "Indicator for moratorium status in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "number_of_fee_for_service_beneficiaries_dual_color",
+                "label": "Number of Fee-for-Service Beneficiaries Dual Color",
+                "description": "The color scale for Number of Fee-for-Service Beneficiaries in selected geographic region for specified reference period and service area which indicates the quartile or extreme value in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "number_of_fee_for_service_beneficiaries_description",
+                "label": "Number of Fee-for-Service Beneficiaries Description",
+                "description": "The description for the range of Number of Fee-for-Service Beneficiaries calculated by quartiles and extreme values"
+              },
+              {
+                "name": "number_of_providers_dual_color",
+                "label": "Number of Providers Dual Color",
+                "description": "The color scale for Number of Providers in selected geographic region for specified reference period and service area which indicates the quartile or extreme value in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "number_of_providers_description",
+                "label": "Number of Providers Description",
+                "description": "The description for the range of Number of Providers calculated by quartiles and extreme values"
+              },
+              {
+                "name": "average_number_of_users_per_provider_dual_color",
+                "label": "Average Number of Users per Provider Dual Color",
+                "description": "The color scale for Average Number of Users per Provider in selected geographic region for specified reference period and service area which indicates the quartile or extreme value in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "average_number_of_users_per_provider_description",
+                "label": "Average Number of Users per Provider Description",
+                "description": "The description for the range of Average Number of Users per Provider calculated by quartiles and extreme values"
+              },
+              {
+                "name": "percentage_of_users_out_of_ffs_beneficiaries_dual_color",
+                "label": "Percentage of Users out of FFS Beneficiaries Dual Color",
+                "description": "The color scale for Percentage of Users out of FFS Beneficiaries in selected geographic region for specified reference period and service area which indicates the quartile or extreme value in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "percentage_of_users_out_of_ffs_beneficiaries_description",
+                "label": "Percentage of Users out of FFS Beneficiaries Description",
+                "description": "The description for the range of Percentage of Users out of FFS Beneficiaries calculated by quartiles and extreme values"
+              },
+              {
+                "name": "number_of_users_dual_color",
+                "label": "Number of Users Dual Color",
+                "description": "The color scale for Number of Users in selected geographic region for specified reference period and service area which indicates the quartile or extreme value in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "number_of_users_description",
+                "label": "Number of Users Description",
+                "description": "The description for the range of Number of Users calculated by quartiles and extreme values"
+              },
+              {
+                "name": "average_number_of_providers_per_county_dual_color",
+                "label": "Average Number of Providers per County Dual Color",
+                "description": "The color scale for Average Number of Providers per County in selected geographic region for specified reference period and service area which indicates the quartile or extreme value in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "npi_per_cnty_description",
+                "label": "Average Number of Providers per County Description",
+                "description": "The description for the range of Average Number of Providers per County calculated by quartiles and extreme values"
+              },
+              {
+                "name": "dusers_dual_color",
+                "label": "Number of Dual Eligible Users Dual Color",
+                "description": "The color scale for Number of Dual Eligible Users in selected geographic region for specified reference period and service area which indicates the quartile or extreme value in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "number_of_dual_eligible_users_description",
+                "label": "Number of Dual Eligible Users Description",
+                "description": "The description for the range of Number of Dual Eligible Users calculated by quartiles and extreme values"
+              },
+              {
+                "name": "percentage_of_dual_eligible_users_out_of_total_users_dual_color",
+                "label": "Percentage of Dual Eligible Users out of Total Users Dual Color",
+                "description": "The color scale for Percentage of Dual Eligible Users out of Total Users in selected geographic region for specified reference period and service area which indicates the quartile or extreme value in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "percentage_of_dual_eligible_users_out_of_total_users_description",
+                "label": "Percentage of Dual Eligible Users out of Total Users Description",
+                "description": "The description for the range of Percentage of Dual Eligible Users out of Total Users calculated by quartiles and extreme values"
+              },
+              {
+                "name": "percentage_of_dual_eligible_users_out_of_dual_eligible_ffs_beneficiaries_dual_color",
+                "label": "Percentage of Dual Eligible Users out of Dual Eligible FFS Beneficiaries Dual Color",
+                "description": "The color scale for Percentage of Dual Eligible Users out of Dual Eligible FFS Beneficiaries in selected geographic region for specified reference period and service area which indicates the quartile or extreme value in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "percentage_of_dual_eligible_users_out_of_dual_eligible_ffs_beneficiaries_description",
+                "label": "Percentage of Dual Eligible Users out of Dual Eligible FFS Beneficiaries Description",
+                "description": "The description for the range of Percentage of Dual Eligible Users out of Dual Eligible FFS Beneficiaries calculated by quartiles and extreme values"
+              },
+              {
+                "name": "total_payment_dual_color",
+                "label": "Total Payment Dual Color",
+                "description": "The color scale for Total Payment in selected geographic region for specified reference period and service area which indicates the quartile or extreme value in selected geographic region for specified reference period and service area"
+              },
+              {
+                "name": "total_payment_description",
+                "label": "Total Payment Description",
+                "description": "The description for the range of Total Payment calculated by quartiles and extreme values"
+              },
+              {
+                "name": "number_of_fee_for_service_beneficiaries_change",
+                "label": "Number of Fee-for-Service Beneficiaries % Change",
+                "description": "The percentage change from the first to the most recent reference period for\u00a0 Number of FFS Beneficiaries"
+              },
+              {
+                "name": "number_of_providers_change",
+                "label": "Number of Providers % Change",
+                "description": "The percentage change from the first to the most recent reference period for Number of Providers"
+              },
+              {
+                "name": "average_number_of_users_per_provider_change",
+                "label": "Average Number of Users per Provider % Change",
+                "description": "The percentage change from the first to the most recent reference period for Average Number of Users per Provider"
+              },
+              {
+                "name": "percentage_of_users_out_of_ffs_beneficiaries_chang",
+                "label": "Percentage of Users out of FFS Beneficiaries % Change",
+                "description": "The percentage change from the first to the most recent reference period for Percentage of Users out of FFS Beneficiaries"
+              },
+              {
+                "name": "number_of_users_change",
+                "label": "Number of Users % Change",
+                "description": "The percentage change from the first to the most recent reference period for Number of Users"
+              },
+              {
+                "name": "average_number_of_providers_per_county_change",
+                "label": "Average Number of Providers per County % Change",
+                "description": "The percentage change from the first to the most recent reference period for Average Number of Providers per County"
+              },
+              {
+                "name": "number_of_dual_eligible_users_change",
+                "label": "Number of Dual Eligible Users % Change",
+                "description": "The percentage change from the first to the most recent reference period for\u00a0 Number of Dual Eligible Users"
+              },
+              {
+                "name": "percentage_of_dual_eligible_users_out_of_total_use",
+                "label": "Percentage of Dual Eligible Users out of Total Users % Change",
+                "description": "The percentage change from the first to the most recent reference period for\u00a0 Percentage of Dual Eligible Users out of Total Users"
+              },
+              {
+                "name": "percentage_of_dual_eligible_users_out_of_dual_elig",
+                "label": "Percentage of Dual Eligible Users out of Dual Eligible FFS Beneficiaries % Change",
+                "description": "The percentage change from the first to the most recent reference period for\u00a0 Percentage of Dual Eligible Users out of Dual Eligible FFS"
+              },
+              {
+                "name": "total_payment_change",
+                "label": "Total Payment % Change",
+                "description": "The percentage change from the first to the most recent reference period for Total Payment"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+]
