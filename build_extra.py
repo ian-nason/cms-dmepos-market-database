@@ -5,7 +5,7 @@ import requests,duckdb
 from decimal import Decimal
 from build import q,sha,api,dump,RESERVE
 ROOT=Path(__file__).resolve().parent
-LOCK=json.loads((ROOT.parent/'cms-registry/evidence/2026-11-29/cms-source-lock.json').read_text())
+LOCK=json.loads(((ROOT/'cms-source-lock.json' if (ROOT/'cms-source-lock.json').exists() else ROOT.parent/'cms-registry/evidence/2026-11-29/cms-source-lock.json')).read_text())
 def source(url,target,expected,exact=True):
  receipt=target.with_suffix('.receipt.json')
  if receipt.exists():

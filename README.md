@@ -30,3 +30,8 @@ tryCatch({
 Public-client verification is recorded separately at publication. Small results can still require remote scans; DuckDB memory bounds do not bound all process memory. Preserve CMS attribution and any third-party notices; no blanket CC0 claim. No restricted claims or employer data are included. Other CMS families are separately scoped in the registry and BACKLOG.json.
 
 Immutable release: https://huggingface.co/datasets/Nason/cms-dmepos-market-database/tree/cabac4370d0638632c8061d0bf6b48274c3e2b79
+
+
+### Standalone source checkout
+
+Install requirements.txt and run the family-specific build_*.py script from this checkout. Frozen source inventories resolve beside the script. build.py supplies shared helpers; its utilization plan is required only when running utilization builds. Program archives are built by build_program.py followed by build_program_archive.py. Builders refresh from the inventoried official URLs; for exact past releases use the retained immutable source archives and verify source-lock hashes. The published database and original source archives are unchanged by this source-layout repair.
